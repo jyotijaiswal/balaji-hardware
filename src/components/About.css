@@ -1,0 +1,69 @@
+.about {
+  background: var(--color-bg-alt);
+  border-top: 1.5px solid var(--color-ink);
+  border-bottom: 1.5px solid var(--color-ink);
+}
+
+.about-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.about-copy h2 {
+  font-size: clamp(26px, 3.2vw, 36px);
+  margin: 14px 0 20px;
+}
+
+.about-copy p {
+  font-size: 15.5px;
+  color: var(--color-ink-soft);
+  text-transform: none;
+  max-width: 480px;
+  margin-bottom: 26px;
+}
+
+.about-badge {
+  display: flex;
+  gap: 10px;
+}
+
+.about-badge span {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: var(--color-primary-tint);
+  color: var(--color-primary-dark);
+}
+
+.about-gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.about-gallery img {
+  width: 100%;
+  height: 100%;
+  min-height: 180px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  border: 1.5px solid var(--color-ink);
+}
+
+@media (max-width: 860px) {
+  .about-inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-gallery {
+    grid-template-columns: 1fr;
+  }
+}

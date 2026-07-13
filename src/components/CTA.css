@@ -1,0 +1,29 @@
+.cta {
+  background: var(--color-ink);
+  text-align: center;
+}
+
+.cta-inner {
+  max-width: 620px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.cta h2 {
+  font-size: clamp(28px, 4vw, 42px);
+  color: var(--color-white);
+  margin-bottom: 14px;
+}
+
+.cta p {
+  color: var(--color-primary-tint);
+  font-size: 16px;
+  text-transform: none;
+  margin-bottom: 30px;
+}
+
+.cta-btn {
+  padding: 16px 34px;
+  font-size: 15px;
+}
